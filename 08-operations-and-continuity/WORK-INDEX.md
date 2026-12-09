@@ -39,3 +39,6 @@ User temporarily halted freelancermap and requested another site already registe
 
 ## Current freelancermap selection — 2026-12-09
 [Three user-selected opportunities](../04-opportunities/freelancermap/README.md): items 1, 3 and 5, IDs 3083657 / 3080246 / 3082256. Read-only sourcing resumed by user; SCREENED / HOLD_ELIGIBILITY / NOT_SUBMITTED. See CURRENT-STATUS FMAP-036. No new application approval.
+
+
+**2026-12-10 — OPP-20261209-001 / PROMPT_READY:** [پرامپت حرفه‌ای ساخت سایت v1.0](../04-opportunities/freelancermap/OPP-20261209-001.md#پرامپت-حرفهای-ساخت-سایت--v10--2026-12-10) در پرونده اصلی ثبت شد. الزامات systeme.io، ایمیل و Digistore24 حفظ شده‌اند. نمونه خصوصی با داده ساختگی و checkout نمایشی؛ اجرای واقعی و ارسال پیشنهاد همچنان HOLD_ELIGIBILITY و نیازمند مجوز. هیچ ساخت/ارسال/هزینه انجام نشده است.
