@@ -1,3 +1,9 @@
+## 2026-12-09 — FMAP-036 — Owner-selected three opportunity records (SCREENED / HOLD)
+
+The user resumed freelancermap read-only sourcing and explicitly requested registration of items 1, 3 and 5 from the five-item review. Three primary records in [freelancermap selected opportunities](../04-opportunities/freelancermap/README.md): 3083657, 3080246 and 3082256. Direct public listing descriptions were re-read on 2026-12-09 over the existing Windows secure tunnel (HTTP 200); all three public structured records identify Germany as applicant country, despite remote contract classification. Degree and specific nationality requirements not explicitly stated in the descriptions; geographic and lawful payment eligibility remain UNVERIFIED. Complete requirements paraphrased in Persian, facts separated from analysis. Website budget 400 EUR shown in structured data (rate basis unverified); SOLCOM 2–4 weeks; HubSpot pilot 20h, subsequent long-term phase excluded unless separately reconsidered. No application, payment, contract, new account, client contact or saved search change. Only selected records, not all prior listings, are in this registration. No Notion write, no new authority. Next: verify geography/payment and scope/skills before seeking explicit proposal approval.
+
+---
+
 ## 2026-11-14 — DJMRN-FREELANCE-WEBSITE-001 — Plugin/free-service discovery (RESEARCH ONLY)
 
 **User intent:** Inspect existing ChatGPT plugins/local Windows/browser tooling for a professional freelance promotional website; identify meaningful zero-cost additions and direct-browser/MCP options; no installation/activation/deployment requested.

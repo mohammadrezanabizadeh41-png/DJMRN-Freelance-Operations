@@ -36,3 +36,6 @@
 
 ## FMAP-035 / JBBR-001 — 2026-10-24 platform switch
 User temporarily halted freelancermap and requested another site already registered. [Decision, fee discrepancies, and next user sign-in](../03-accounts-and-operations/jobbers-2026-10-24-start.md). **Existing Jobbers account history ≠ current logged-in verification**. Preserve the historic Plan A/B and all site reviews, no Notion writes or platform action.
+
+## Current freelancermap selection — 2026-12-09
+[Three user-selected opportunities](../04-opportunities/freelancermap/README.md): items 1, 3 and 5, IDs 3083657 / 3080246 / 3082256. Read-only sourcing resumed by user; SCREENED / HOLD_ELIGIBILITY / NOT_SUBMITTED. See CURRENT-STATUS FMAP-036. No new application approval.
