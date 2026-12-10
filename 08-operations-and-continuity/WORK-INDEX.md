@@ -42,3 +42,8 @@ User temporarily halted freelancermap and requested another site already registe
 
 
 **2026-12-10 — OPP-20261209-001 / PROMPT_READY:** [پرامپت حرفه‌ای ساخت سایت v1.0](../04-opportunities/freelancermap/OPP-20261209-001.md#پرامپت-حرفهای-ساخت-سایت--v10--2026-12-10) در پرونده اصلی ثبت شد. الزامات systeme.io، ایمیل و Digistore24 حفظ شده‌اند. نمونه خصوصی با داده ساختگی و checkout نمایشی؛ اجرای واقعی و ارسال پیشنهاد همچنان HOLD_ELIGIBILITY و نیازمند مجوز. هیچ ساخت/ارسال/هزینه انجام نشده است.
+
+
+## FMAP-038 — 2026-12-11
+
+2026-12-11 — FMAP-038 — OPP-20261209-001: NONBINDING_INTEREST_SENT / AWAIT_CLIENT_REPLY / HOLD_ELIGIBILITY_FOR_CONTRACT. Owner explicitly approved sending the initial German message after being informed that eligibility was unresolved, and approved an illustrative 30/30/25/15 milestone split (EUR 120/120/100/60 if EUR 400 agreed). Windows secure tunnel, existing authenticated Freelancermap UI, exact text readback before single send; UI confirmed “Application successfully sent on 12/11/2026” and delivery to inbox. The message asks whether international remote collaboration is accepted, conditions USDT on lawful/compliant payment, proposes mutually agreed WhatsApp communication and written scope, external expenses only on prior approval. No contract, actual payment, expense, account change or work commencement; no client acceptance yet. Geography, payment legality, final fee and provider access remain UNVERIFIED. Next: read reply, verify conditions before contract or work. Other two opportunities unchanged.
